@@ -1,12 +1,12 @@
 {
   "app": "BeeLight",
-  "version": "1.3.0",
-  "released": "2026-12-13",
-  "notes": "Added automatic updater so the user doesn't need to ask for the new .zxp file each time. \nAdded a new \"Open Output Folder\" button to see where the baked png sequence saved incase the user forgot to set a preferred destination.",
+  "version": "1.4.0",
+  "released": "2026-12-19",
+  "notes": "New look: a redesigned panel and viewport with Dark, Light and After Effects themes.\nSettings: the gear icon changes the theme and interface size, in both the panel and the viewport.\nGuided tour: a short walkthrough you can replay from Settings.",
   "zxp": {
-    "url": "https://github.com/pi-vfx-aep/beelight-releases/releases/download/v1.3.0/BeeLight_1.3.0.zxp",
-    "sha256": "2f5b61587b193e90375b7ccfb29577bc2816d79344d77c028a5235ac54c7f54a",
-    "size": 511518
+    "url": "https://github.com/pi-vfx-aep/beelight-releases/releases/download/v1.4.0/BeeLight_1.4.0.zxp",
+    "sha256": "ae4430ef58eebca34d36aee8c08925a34da94f84a2caa0bc2b3c6966e7023d96",
+    "size": 616818
   },
-  "signature": "Hyhi0/lrepIIRI9YVDjQ3EXyA+nD9byBF//yH3pzBAXPm8EUrHrc9zoGjOqFuHUwl2F4XYPgBvhqLWd8UhbXlaLNpt5GcSHh0zjt1nhzv3Xn3jH4RllqY8YINYuJ7NyxR6KNyfuTKv9fxZ5/d4Uw0uf9LFlykt5KRpC3F3cADytNF2phXdUXitI4Ackg4+7fFR4VbGaX2Z6YH5ujx9bgXJCfbGQravrJ0M0ui5RMZ8/0mOcg3eWRz4n5//t1+rkkoJhtQXc6V72uh8kuMar5ad4oCojDu07N+aFtdqzZNb2k2O4Rg1qQyKPjROjSdy4esBgGdppCVY5Iv91vlBwTbw=="
+  "signature": "VBP0a1Pq/FGscQVXupNl+LUTFYAS4fuZA9py0G1vPFNRCIMS6oMqSgKZlyxlUf/kcxN6ZeomY/uOrGe1ekMu1C7U76a1SLRXvhXyc10a3qV5hhenoE2zr4fMDAErlU/TNFbEHaJ4Xqhgf/w7WecPL5N4JtMnUKq1gcfy7UYCzs8JnxLBRwzlSc4RsWbJ62v2eAoRjLwVM1otgqa1BH4Dr9R92BoXTCjxMVzkQrxF8oNO8UXOE/Wy1kepUucYDJTDSOk2dmeLmpV1psmNg0mdUmYFgAUqAP1WPlxuhQO0rRSW9G3ZqCKILRz99OdTPGhX4i4NNi/DvWgrjHyF/bJxJA=="
 }
