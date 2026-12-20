@@ -5,8 +5,8 @@
   "notes": "Camera import fixed: the sequence now registers 1:1 and is no longer lit twice in After Effects.\nThe option to add After Effects lights on import is removed, since the bake already contains your lighting.\nDepth passes delivered as .exr sequences are now detected, so the 3D viewport shows real depth.\nSmoother preview: frames are cached while you play with the spacebar.\nNew presets: Soft beauty, Rembrandt and Daylight.\nStep through frames with the arrow keys, and hold P to see the original footage",
   "zxp": {
     "url": "https://github.com/pi-vfx-aep/beelight-releases/releases/download/v1.4.1/BeeLight_1.4.1.zxp",
-    "sha256": "dc3b6f00a296de32de0e8d3c2c2f83e43a3746af091f75be16b02ffb6a1bfaab",
-    "size": 623297
+    "sha256": "4b52aada431e05f60758ae8c0c1959f4a16d8f026148d168c8e483f2eddb0fdf",
+    "size": 623611
   },
-  "signature": "eTLTnR54tDna9Ofx8wRbs8a7KDmFZuW5HLDECpBsqeZpybWAoMRrjBsfPBEt/Rd2CqHyRHGHwpZOQH8ZS9laSdfXitICs+8Fp7j9hSxLzQoyg/slqR56t+pANOTJ+AAgEeK1jL/OxzYKKTUQNq2r+HnCQArxlnhw/97DhrsMH9If739BmnMnSyowjn5AmE07i7Y2wRAx76/Jn8HK7mhiZZLR7YNLuWs7J6uLybpCIRpDVRN8m4gHiN5h2+n/+zflg/9+MrOdzTAJNWSiMOk9mOkFHDFwBK+18KrtSYrF8OVSl6rmdcMsX/z/SVELolsQw5Wh5NQnvYG0tAC5G10KRA=="
+  "signature": "f1kqbWZXKPFxhJNlFhMBni8zkOBY+NIabe0jxUbdYBdyamLl/faFzAZzZdLPBHlHjftsZAIMVLcc4MPROeWXwoDMrIg8BNPGw1ZjH1DLMbZTPUGT/Uo2R7vPGEnHvwKIW9K0tJ++tNVnWmubTgD2WdUv0YuQZg27ysUNGO8vGTi/9WeY+Wf8FpcIXxaXZrCY5OP8KvxYc2JSZXVbjudoLWUsky4izCkpEbZ00Q9iBOnIVjUb+BidDsZVnbfRuJu0wgw4jNn38k0EZ/F/pR7wr8BS206kmYfOYK86xeRUwlCqJ7s+gnPVviRhXRThtMZwGlqiYm1FG0lKmikhx3Dliw=="
 }
