@@ -1,12 +1,12 @@
 {
   "app": "BeeLight",
-  "version": "1.4.0",
-  "released": "2026-12-19",
-  "notes": "New look: a redesigned panel and viewport with Dark, Light and After Effects themes.\nSettings: the gear icon changes the theme and interface size, in both the panel and the viewport.\nGuided tour: a short walkthrough you can replay from Settings.",
+  "version": "1.4.2",
+  "released": "2026-12-20",
+  "notes": "Camera import fixed: the sequence now registers 1:1 and is no longer lit twice in After Effects.\nThe option to add After Effects lights on import is removed, since the bake already contains your lighting.\nDepth passes delivered as .exr sequences are now detected, so the 3D viewport shows real depth.\nSmoother preview: frames are cached while you play with the spacebar.\nNew presets: Soft beauty, Rembrandt and Daylight.\nStep through frames with the arrow keys, and hold P to see the original footage",
   "zxp": {
-    "url": "https://github.com/pi-vfx-aep/beelight-releases/releases/download/v1.4.0/BeeLight_1.4.0.zxp",
-    "sha256": "ae4430ef58eebca34d36aee8c08925a34da94f84a2caa0bc2b3c6966e7023d96",
-    "size": 616818
+    "url": "https://github.com/pi-vfx-aep/beelight-releases/releases/download/v1.4.2/BeeLight_1.4.2.zxp",
+    "sha256": "b1334c44a1a521b3ce8a9f04ed6260ea6cfeb57847859975b508145fed7d5d34",
+    "size": 623116
   },
-  "signature": "VBP0a1Pq/FGscQVXupNl+LUTFYAS4fuZA9py0G1vPFNRCIMS6oMqSgKZlyxlUf/kcxN6ZeomY/uOrGe1ekMu1C7U76a1SLRXvhXyc10a3qV5hhenoE2zr4fMDAErlU/TNFbEHaJ4Xqhgf/w7WecPL5N4JtMnUKq1gcfy7UYCzs8JnxLBRwzlSc4RsWbJ62v2eAoRjLwVM1otgqa1BH4Dr9R92BoXTCjxMVzkQrxF8oNO8UXOE/Wy1kepUucYDJTDSOk2dmeLmpV1psmNg0mdUmYFgAUqAP1WPlxuhQO0rRSW9G3ZqCKILRz99OdTPGhX4i4NNi/DvWgrjHyF/bJxJA=="
+  "signature": "Xsi6kG8KTZgqMVMJTdUgPmyJ1c8H3UE4cHcwPqGrmfy5/7exA0eBBEcW48jKpMP5fHcExdqDixXf8ZFv2+ljcHkFzwxampEgPbOMvf3wcJAKPybQcsabOtkJ8titSyLwNLjQQMEyfW0SduMRNK/Koz5I1df6jw7JEBQAx9s63GI0QNKAO15OuDFQhrR2oahBEcmg/G+bzcF1/8fAIZA4ZjsOSzugGnEXASRwvQe5bl0CVQ0emBAjw6sRELmdPdmgZEGQV837y5QTLXZWm4TU9892tUnrbbCqsvRwVt19lA39a6YYL6UKI0WG2EsjBETuFEUzhqgP1Hzj81yfbZg3Qw=="
 }
